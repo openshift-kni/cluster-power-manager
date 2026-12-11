@@ -61,6 +61,17 @@
             "matchUpdateTypes": [
                 "minor"
             ]
+        },
+        {
+            "description": "These workflows are synced from upstream; Dependabot updates them there and the sync brings them in. Konflux would duplicate those PRs. Keep in sync with .upstream-sync-ignore.",
+            "enabled": false,
+            "matchFileNames": [
+                ".github/workflows/codeql.yaml",
+                ".github/workflows/scorecard.yaml"
+            ],
+            "matchManagers": [
+                "github-actions"
+            ]
         }
     ],
     "prConcurrentLimit": 0,

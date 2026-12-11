@@ -1,7 +1,17 @@
 # Paths intentionally owned or excluded by the downstream repository.
 # An upstream PR is skipped only when every changed path matches this file.
 
-# GitHub Actions CI will be replaced by downstream Prow jobs.
+# Downstream-owned GitHub Actions workflows.
+#
+# CI runs in Prow; upstream's .github/workflows/ci.yaml was deleted downstream.
+# Upstream PRs that touch only ci.yaml are skipped, but upstream Dependabot
+# groups Actions bumps, so its PRs usually also touch codeql.yaml and
+# scorecard.yaml. Those PRs are kept and the sync reports a modify/delete
+# conflict on ci.yaml; resolve it with `git rm .github/workflows/ci.yaml`.
+#
+# Workflow files synced from upstream (not listed here) must be listed in the
+# github-actions matchFileNames rule in renovate.json, so Konflux does not
+# duplicate upstream Dependabot updates.
 .github/workflows/ci.yaml
 .github/workflows/bundle-check.yaml
 
