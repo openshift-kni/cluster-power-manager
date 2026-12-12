@@ -2,7 +2,7 @@
 # Manager
 - key: manager
   source: quay.io/openshift-kni/cluster-power-manager-operator:5.1.0
-  target: quay.io/redhat-user-workloads/telco-5g-tenant/cluster-power-manager-controller-5-1@sha256:f298c4110aae472a6eb15138a89926396f194a0210d4fa6eb62a7cad8a4f811f
+  target: quay.io/redhat-user-workloads/telco-5g-tenant/cluster-power-manager-controller-5-1@sha256:d3b9aa9c181ec9fc378678e83b8d9b1e0285b6f8cce76a93d5fc8b0f58e63364
 #
 # Node Agent
 - key: node_agent
