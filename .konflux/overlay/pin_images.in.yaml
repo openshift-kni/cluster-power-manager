@@ -7,5 +7,5 @@
 # Node Agent
 - key: node_agent
   source: quay.io/openshift-kni/cluster-power-node-agent:5.1.0
-  target: quay.io/redhat-user-workloads/telco-5g-tenant/cluster-power-manager-node-agent-5-1@sha256:c9decd788430beb23a8dea3c0797487cf96243c10206144b0f6b0c1b22ab3986
+  target: quay.io/redhat-user-workloads/telco-5g-tenant/cluster-power-manager-node-agent-5-1@sha256:f87835ce569c7973c770fc7a5245f45fa9ae0738f54327bb150a78f048d44dbc
 #
